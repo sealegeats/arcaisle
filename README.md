@@ -17,7 +17,7 @@ It produces two things you can use at the shop:
 
 It's a single window. No install, no account, no cloud.
 
-![placeholder for screenshot — drop a screenshot.png in the repo root]
+![ArcAisle screenshot](arcaisle/screenshot.jpg)
 
 ---
 
