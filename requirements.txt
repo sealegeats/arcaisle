@@ -1,0 +1,8 @@
+# Runtime dependency — parses recipe ingredient lists from URLs.
+# Tkinter is part of the Python standard library and is NOT listed here
+# (on Linux it may need a separate system package: python3-tk).
+recipe-scrapers>=15.0
+
+# Build-time only — used to produce the standalone .exe. Install with the
+# rest, or separately when you're ready to package:  pip install pyinstaller
+pyinstaller>=6.0
